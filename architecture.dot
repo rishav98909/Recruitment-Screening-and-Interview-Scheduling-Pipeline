@@ -1,0 +1,12 @@
+digraph pipeline {
+  graph [rankdir=TB,bgcolor="white",pad="0.1",nodesep="0.22",ranksep="0.28"];
+  node [shape=box,style="rounded,filled",color="#46727A",fillcolor="#EFF7F6",fontname="DejaVu Sans",fontsize=11];
+  edge [color="#516876",fontname="DejaVu Sans",fontsize=9];
+  coordinator [label="Coordinator\ninvokes each stage and appends its result"];
+  parser [label="Parser\nextract fields"]; matcher [label="Matcher\nscore evidence"];
+  ranker [label="Ranker\norder candidates"]; reviewer [label="Reviewer\ncheck fields and reasons"];
+  scheduler [label="Scheduler\nallocate slots"]; hold [label="Hold for review\nno slots assigned",fillcolor="#FFF3DF"];
+  {rank=same; parser; matcher; ranker;}
+  coordinator -> parser; parser -> matcher; matcher -> ranker;
+  ranker -> reviewer; reviewer -> scheduler [label="clear"]; reviewer -> hold [label="flag"];
+}

@@ -1,0 +1,10 @@
+test_hold (test_pipeline.PipelineTests.test_hold) ... ok
+test_repeated_run_appends (test_pipeline.PipelineTests.test_repeated_run_appends) ... ok
+test_shortage (test_pipeline.PipelineTests.test_shortage) ... ok
+test_standard (test_pipeline.PipelineTests.test_standard) ... ok
+test_unknown_experience_and_tie (test_pipeline.PipelineTests.test_unknown_experience_and_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK

@@ -1,0 +1,9 @@
+{
+  "job": {"title": "Data Analyst Intern", "skills": {"SQL": 40, "Excel": 35}, "months": 6, "experience_points": 25, "places": 2},
+  "resumes": {
+    "C01": "Skills: SQL, Excel\nExperience: 8 months\nEducation: BTech",
+    "C02": "Skills: SQL, Excel\nExperience: 3 months\nEducation: BSc",
+    "C03": "Skills: Excel\nExperience: 7 months\nEducation: BCA"
+  },
+  "slots": ["2026-12-01 10:00 IST", "2026-12-01 10:30 IST"]
+}

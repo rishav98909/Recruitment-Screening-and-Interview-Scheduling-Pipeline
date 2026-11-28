@@ -1,0 +1,9 @@
+Execution mode: local
+parser       3 profiles extracted
+matcher      scores and evidence recorded
+ranker       shortlisted C01, C02
+reviewer     review passed
+scheduler    C01 2026-12-01 10:00 IST | C02 2026-12-01 10:30 IST
+C01 | 100 | SQL listed (+40), Excel listed (+35), experience 8 months (+25) | 2026-12-01 10:00 IST
+C02 | 75 | SQL listed (+40), Excel listed (+35), experience 3 months (+0) | 2026-12-01 10:30 IST
+C03 | 60 | SQL unlisted (+0), Excel listed (+35), experience 7 months (+25) | no appointment

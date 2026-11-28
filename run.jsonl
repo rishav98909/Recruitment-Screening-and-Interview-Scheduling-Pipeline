@@ -1,0 +1,10 @@
+{"run": "1661864be96f44b2a537ecdd59b33a86", "mode": "local", "agent": "parser", "time": "2026-11-28T08:38:59.565732+00:00", "result": "3 profiles extracted"}
+{"run": "1661864be96f44b2a537ecdd59b33a86", "mode": "local", "agent": "matcher", "time": "2026-11-28T08:38:59.565859+00:00", "result": "scores and evidence recorded"}
+{"run": "1661864be96f44b2a537ecdd59b33a86", "mode": "local", "agent": "ranker", "time": "2026-11-28T08:38:59.565911+00:00", "result": "shortlisted C01, C02"}
+{"run": "1661864be96f44b2a537ecdd59b33a86", "mode": "local", "agent": "reviewer", "time": "2026-11-28T08:38:59.566119+00:00", "result": "review passed"}
+{"run": "1661864be96f44b2a537ecdd59b33a86", "mode": "local", "agent": "scheduler", "time": "2026-11-28T08:38:59.566148+00:00", "result": "C01 2026-12-01 10:00 IST | C02 2026-12-01 10:30 IST"}
+{"run": "b152b31256714265b037c5f6cef0681d", "mode": "local", "agent": "parser", "time": "2026-11-28T08:39:37.403849+00:00", "result": "3 profiles extracted"}
+{"run": "b152b31256714265b037c5f6cef0681d", "mode": "local", "agent": "matcher", "time": "2026-11-28T08:39:37.403944+00:00", "result": "scores and evidence recorded"}
+{"run": "b152b31256714265b037c5f6cef0681d", "mode": "local", "agent": "ranker", "time": "2026-11-28T08:39:37.403977+00:00", "result": "shortlisted C01, C02"}
+{"run": "b152b31256714265b037c5f6cef0681d", "mode": "local", "agent": "reviewer", "time": "2026-11-28T08:39:37.404184+00:00", "result": "review passed"}
+{"run": "b152b31256714265b037c5f6cef0681d", "mode": "local", "agent": "scheduler", "time": "2026-11-28T08:39:37.404211+00:00", "result": "C01 2026-12-01 10:00 IST | C02 2026-12-01 10:30 IST"}
